@@ -1,6 +1,6 @@
 # NoteWall · 便签墙
 
-[English](README.en.md) · **中文** · v0.3.1
+[English](README.en.md) · **中文** · v0.3.2
 
 给 DeepSeek Harness 的便签墙。从左侧栏随手记，想起来了拖进会话。
 

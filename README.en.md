@@ -1,6 +1,6 @@
 # NoteWall
 
-[中文](README.md) · **English** · v0.3.1
+[中文](README.md) · **English** · v0.3.2
 
 A sticky-note wall for DeepSeek Harness. Jot from the sidebar, drag into a conversation when you need it.
 
