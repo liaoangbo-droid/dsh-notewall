@@ -1,6 +1,6 @@
 # NoteWall · 便签墙
 
-[English](README.en.md) · **中文** · v0.3.0
+[English](README.en.md) · **中文** · v0.3.1
 
 给 DeepSeek Harness 的便签墙。从左侧栏随手记，想起来了拖进会话。
 
@@ -60,6 +60,8 @@ dsh plugin --profile web add "$PWD"
 ```
 
 `lib/client.js` 已随仓库提供，**不需要自己构建**；只有改了 `client/` 源码才需要 `node scripts/build-client.mjs` 后刷新页面。
+
+已在 DSH 0.2.2 与 0.3.0-rc.2 上验证；`package.json` 的 `engines.dsh` 声明了兼容范围。
 
 ## 模型工具
 

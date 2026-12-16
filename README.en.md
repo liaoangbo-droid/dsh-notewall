@@ -1,6 +1,6 @@
 # NoteWall
 
-[中文](README.md) · **English** · v0.3.0
+[中文](README.md) · **English** · v0.3.1
 
 A sticky-note wall for DeepSeek Harness. Jot from the sidebar, drag into a conversation when you need it.
 
@@ -60,6 +60,8 @@ dsh plugin --profile web add "$PWD"
 ```
 
 `lib/client.js` ships with the repo — **you don't need to build**. Only after editing `client/` sources do you run `node scripts/build-client.mjs` and refresh the page.
+
+Verified on DSH 0.2.2 and 0.3.0-rc.2; the compatible range is declared in `engines.dsh` in `package.json`.
 
 ## Model tools
 
