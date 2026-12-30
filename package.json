@@ -14,6 +14,29 @@
     "./package.json": "./package.json"
   },
   "dsh": {
+    "dataDirsVersion": 2,
+    "dataDirs": [
+      {
+        "id": "sticky-wall",
+        "root": "dshHome",
+        "path": "sticky-wall",
+        "env": [
+          "STICKY_WALL_HOME"
+        ],
+        "allowOutsideHome": true,
+        "role": "config",
+        "label": {
+          "zh": "便签墙数据与图片",
+          "en": "NoteWall data and media"
+        },
+        "exclude": [
+          "boot-trace.jsonl",
+          "*.tmp",
+          "*.lock",
+          "*.corrupt-*"
+        ]
+      }
+    ],
     "bundle": {
       "patch": "./cordis.patch.yml"
     },
